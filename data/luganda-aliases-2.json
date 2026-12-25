@@ -1,0 +1,171 @@
+{
+ "lmm-prices": [
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#355"
+     },
+     "odoo_id": {
+      "N": "355"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "malaria medicine"
+       },
+       {
+        "S": "malaria drug"
+       },
+       {
+        "S": "antimalarial"
+       },
+       {
+        "S": "malaria treatment"
+       },
+       {
+        "S": "malaria syrup"
+       },
+       {
+        "S": "coartem"
+       },
+       {
+        "S": "eddagala lya malaria"
+       },
+       {
+        "S": "eddagala ly'omusujja"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#414"
+     },
+     "odoo_id": {
+      "N": "414"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "malaria medicine"
+       },
+       {
+        "S": "malaria drug"
+       },
+       {
+        "S": "antimalarial"
+       },
+       {
+        "S": "malaria tablets"
+       },
+       {
+        "S": "malaria treatment for children"
+       },
+       {
+        "S": "p-alaxin"
+       },
+       {
+        "S": "eddagala lya malaria"
+       },
+       {
+        "S": "eddagala ly'omusujja ery'abaana"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#340"
+     },
+     "odoo_id": {
+      "N": "340"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "malaria injection"
+       },
+       {
+        "S": "antimalarial injection"
+       },
+       {
+        "S": "artemether"
+       },
+       {
+        "S": "empiso ya malaria"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#331"
+     },
+     "odoo_id": {
+      "N": "331"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "malaria injection"
+       },
+       {
+        "S": "severe malaria"
+       },
+       {
+        "S": "antimalarial injection"
+       },
+       {
+        "S": "artesunate"
+       },
+       {
+        "S": "empiso ya malaria"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#334"
+     },
+     "odoo_id": {
+      "N": "334"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "malaria injection"
+       },
+       {
+        "S": "quinine"
+       },
+       {
+        "S": "antimalarial injection"
+       },
+       {
+        "S": "empiso ya kwinini"
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

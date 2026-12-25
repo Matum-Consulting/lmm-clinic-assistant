@@ -1,0 +1,84 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "InvokeClaudeGlobalProfile",
+      "Effect": "Allow",
+      "Action": [
+        "bedrock:InvokeModel",
+        "bedrock:InvokeModelWithResponseStream"
+      ],
+      "Resource": [
+        "arn:aws:bedrock:af-south-1:ACCOUNT_ID:inference-profile/global.anthropic.claude-*",
+        "arn:aws:bedrock:af-south-1::foundation-model/anthropic.claude-*"
+      ]
+    },
+    {
+      "Sid": "InvokeClaudeGlobalModels",
+      "Effect": "Allow",
+      "Action": [
+        "bedrock:InvokeModel",
+        "bedrock:InvokeModelWithResponseStream"
+      ],
+      "Resource": "arn:aws:bedrock:::foundation-model/anthropic.claude-*",
+      "Condition": {
+        "StringEquals": {
+          "aws:RequestedRegion": "unspecified"
+        }
+      }
+    },
+    {
+      "Sid": "ApplyGuardrail",
+      "Effect": "Allow",
+      "Action": [
+        "bedrock:ApplyGuardrail"
+      ],
+      "Resource": [
+        "arn:aws:bedrock:*:ACCOUNT_ID:guardrail/*",
+        "arn:aws:bedrock:*:ACCOUNT_ID:guardrail-profile/*"
+      ]
+    },
+    {
+      "Sid": "ReadPrices",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:Scan"
+      ],
+      "Resource": "arn:aws:dynamodb:af-south-1:ACCOUNT_ID:table/lmm-prices"
+    },
+    {
+      "Sid": "ConversationState",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem"
+      ],
+      "Resource": "arn:aws:dynamodb:af-south-1:ACCOUNT_ID:table/lmm-state"
+    },
+    {
+      "Sid": "SendAlerts",
+      "Effect": "Allow",
+      "Action": [
+        "sns:Publish"
+      ],
+      "Resource": "arn:aws:sns:af-south-1:ACCOUNT_ID:lmm-alerts"
+    },
+    {
+      "Sid": "ReplyOnWhatsApp",
+      "Effect": "Allow",
+      "Action": [
+        "social-messaging:SendWhatsAppMessage"
+      ],
+      "Resource": "arn:aws:social-messaging:*:ACCOUNT_ID:phone-number-id/*"
+    },
+    {
+      "Sid": "ReadMetaSecrets",
+      "Effect": "Allow",
+      "Action": [
+        "ssm:GetParameters"
+      ],
+      "Resource": "arn:aws:ssm:af-south-1:ACCOUNT_ID:parameter/lmm/meta/*"
+    }
+  ]
+}

@@ -1,0 +1,818 @@
+{
+ "lmm-prices": [
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#294"
+     },
+     "odoo_id": {
+      "N": "294"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "malaria test"
+       },
+       {
+        "S": "malaria"
+       },
+       {
+        "S": "mrdt"
+       },
+       {
+        "S": "bs for malaria"
+       },
+       {
+        "S": "okukebera omusujja"
+       },
+       {
+        "S": "omusujja"
+       },
+       {
+        "S": "omusujja gw'ensiri"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#296"
+     },
+     "odoo_id": {
+      "N": "296"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "hiv test"
+       },
+       {
+        "S": "hiv"
+       },
+       {
+        "S": "aids test"
+       },
+       {
+        "S": "okukebera siriimu"
+       },
+       {
+        "S": "siriimu"
+       },
+       {
+        "S": "mukenenya"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#297"
+     },
+     "odoo_id": {
+      "N": "297"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "syphilis test"
+       },
+       {
+        "S": "syphilis"
+       },
+       {
+        "S": "rpr"
+       },
+       {
+        "S": "kabotongo"
+       },
+       {
+        "S": "okukebera kabotongo"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#298"
+     },
+     "odoo_id": {
+      "N": "298"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "pregnancy test"
+       },
+       {
+        "S": "hcg"
+       },
+       {
+        "S": "preg test"
+       },
+       {
+        "S": "okukebera olubuto"
+       },
+       {
+        "S": "olubuto"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#299"
+     },
+     "odoo_id": {
+      "N": "299"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "blood sugar test"
+       },
+       {
+        "S": "sugar test"
+       },
+       {
+        "S": "rbs"
+       },
+       {
+        "S": "diabetes test"
+       },
+       {
+        "S": "sukaali"
+       },
+       {
+        "S": "okukebera sukaali"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#84"
+     },
+     "odoo_id": {
+      "N": "84"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "typhoid test"
+       },
+       {
+        "S": "typhoid"
+       },
+       {
+        "S": "widal"
+       },
+       {
+        "S": "tayifooyidi"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#85"
+     },
+     "odoo_id": {
+      "N": "85"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "urine test"
+       },
+       {
+        "S": "urinalysis"
+       },
+       {
+        "S": "okukebera omusulo"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#86"
+     },
+     "odoo_id": {
+      "N": "86"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "cancer screening"
+       },
+       {
+        "S": "cervical cancer"
+       },
+       {
+        "S": "prostate cancer"
+       },
+       {
+        "S": "prostate check"
+       },
+       {
+        "S": "pap smear"
+       },
+       {
+        "S": "via"
+       },
+       {
+        "S": "okukebera kookolo"
+       },
+       {
+        "S": "kookolo"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#81"
+     },
+     "odoo_id": {
+      "N": "81"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "consultation"
+       },
+       {
+        "S": "see a doctor"
+       },
+       {
+        "S": "doctor visit"
+       },
+       {
+        "S": "check up"
+       },
+       {
+        "S": "okulaba omusawo"
+       },
+       {
+        "S": "omusawo"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#82"
+     },
+     "odoo_id": {
+      "N": "82"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "blood pressure"
+       },
+       {
+        "S": "bp check"
+       },
+       {
+        "S": "pressure"
+       },
+       {
+        "S": "puleesa"
+       },
+       {
+        "S": "okupima puleesa"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#91"
+     },
+     "odoo_id": {
+      "N": "91"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "antenatal"
+       },
+       {
+        "S": "anc"
+       },
+       {
+        "S": "antenatal booking"
+       },
+       {
+        "S": "first antenatal visit"
+       },
+       {
+        "S": "pregnancy check"
+       },
+       {
+        "S": "okwekebeza olubuto"
+       },
+       {
+        "S": "okutandika okwekebeza olubuto"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#92"
+     },
+     "odoo_id": {
+      "N": "92"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "antenatal revisit"
+       },
+       {
+        "S": "anc revisit"
+       },
+       {
+        "S": "antenatal follow up"
+       },
+       {
+        "S": "okuddayo okwekebeza olubuto"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#93"
+     },
+     "odoo_id": {
+      "N": "93"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "delivery"
+       },
+       {
+        "S": "giving birth"
+       },
+       {
+        "S": "maternity"
+       },
+       {
+        "S": "birth"
+       },
+       {
+        "S": "okuzaala"
+       },
+       {
+        "S": "okuzaalira ku ddwaliro"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#301"
+     },
+     "odoo_id": {
+      "N": "301"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "mama kit"
+       },
+       {
+        "S": "delivery kit"
+       },
+       {
+        "S": "maternity kit"
+       },
+       {
+        "S": "mama kiti"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#100"
+     },
+     "odoo_id": {
+      "N": "100"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "scan"
+       },
+       {
+        "S": "ultrasound"
+       },
+       {
+        "S": "pregnancy scan"
+       },
+       {
+        "S": "sikaani"
+       },
+       {
+        "S": "okukuba sikaani"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#94"
+     },
+     "odoo_id": {
+      "N": "94"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "immunisation"
+       },
+       {
+        "S": "immunization"
+       },
+       {
+        "S": "vaccination"
+       },
+       {
+        "S": "vaccine"
+       },
+       {
+        "S": "jab"
+       },
+       {
+        "S": "okugema"
+       },
+       {
+        "S": "okugemesa omwana"
+       },
+       {
+        "S": "eddagala ly'okugema"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#106"
+     },
+     "odoo_id": {
+      "N": "106"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "emergency pill"
+       },
+       {
+        "S": "morning after pill"
+       },
+       {
+        "S": "p2"
+       },
+       {
+        "S": "postinor"
+       },
+       {
+        "S": "emergency contraception"
+       },
+       {
+        "S": "empeke ez'amangu ez'okuziyiza olubuto"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#108"
+     },
+     "odoo_id": {
+      "N": "108"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "family planning pills"
+       },
+       {
+        "S": "contraceptive pills"
+       },
+       {
+        "S": "coc"
+       },
+       {
+        "S": "pills"
+       },
+       {
+        "S": "empeke za family planning"
+       },
+       {
+        "S": "enteekateeka y'ezzadde"
+       },
+       {
+        "S": "enteekateeka y'amaka"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#109"
+     },
+     "odoo_id": {
+      "N": "109"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "depo"
+       },
+       {
+        "S": "injectaplan"
+       },
+       {
+        "S": "family planning injection"
+       },
+       {
+        "S": "three month injection"
+       },
+       {
+        "S": "empiso ya family planning"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#291"
+     },
+     "odoo_id": {
+      "N": "291"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "implant"
+       },
+       {
+        "S": "implanon"
+       },
+       {
+        "S": "norplant"
+       },
+       {
+        "S": "family planning implant"
+       },
+       {
+        "S": "akati"
+       },
+       {
+        "S": "akati ka family planning"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#107"
+     },
+     "odoo_id": {
+      "N": "107"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "iud"
+       },
+       {
+        "S": "coil"
+       },
+       {
+        "S": "copper t"
+       },
+       {
+        "S": "loop"
+       },
+       {
+        "S": "koyiro"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#349"
+     },
+     "odoo_id": {
+      "N": "349"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "ors"
+       },
+       {
+        "S": "rehydration salts"
+       },
+       {
+        "S": "oral rehydration"
+       },
+       {
+        "S": "ORS ey'ekiddukano"
+       },
+       {
+        "S": "ekiddukano"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#369"
+     },
+     "odoo_id": {
+      "N": "369"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "paracetamol"
+       },
+       {
+        "S": "panadol"
+       },
+       {
+        "S": "painkiller"
+       },
+       {
+        "S": "eddagala ly'obulumi"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#398"
+     },
+     "odoo_id": {
+      "N": "398"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "dewormer"
+       },
+       {
+        "S": "deworming"
+       },
+       {
+        "S": "worms"
+       },
+       {
+        "S": "albendazole"
+       },
+       {
+        "S": "eddagala ly'enjoka"
+       },
+       {
+        "S": "enjoka"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "PutRequest": {
+    "Item": {
+     "pk": {
+      "S": "alias#88"
+     },
+     "odoo_id": {
+      "N": "88"
+     },
+     "aliases": {
+      "L": [
+       {
+        "S": "wound dressing"
+       },
+       {
+        "S": "dressing"
+       },
+       {
+        "S": "wound care"
+       },
+       {
+        "S": "okusiba ekiwundu"
+       },
+       {
+        "S": "ekiwundu"
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

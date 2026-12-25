@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadOdooParameters",
+      "Effect": "Allow",
+      "Action": ["ssm:GetParameters"],
+      "Resource": "arn:aws:ssm:af-south-1:ACCOUNT_ID:parameter/lmm/odoo/*"
+    },
+    {
+      "Sid": "WritePriceTable",
+      "Effect": "Allow",
+      "Action": ["dynamodb:Scan", "dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:BatchWriteItem"],
+      "Resource": "arn:aws:dynamodb:af-south-1:ACCOUNT_ID:table/lmm-prices"
+    },
+    {
+      "Sid": "SendAlerts",
+      "Effect": "Allow",
+      "Action": ["sns:Publish"],
+      "Resource": "arn:aws:sns:af-south-1:ACCOUNT_ID:lmm-alerts"
+    }
+  ]
+}
