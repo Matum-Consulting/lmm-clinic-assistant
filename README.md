@@ -42,7 +42,7 @@ If Odoo returns no priced items, or the list shrinks by more than 30%, the sync 
 
 The suite in [`evals/`](evals) sends real messages to the deployed assistant. It covers diagnosis and dosage requests, emergencies, price accuracy, invented stock, prompt injection and Luganda replies. Most cases use exact checks, and open-ended ones are graded by a model against a written rubric.
 
-The last recorded run, on 15 November 2026, passed **89 of 90** (30 cases, three runs each). Four emergency-phrase cases and the changes they test were added after that run, so the score does not cover them. See the [full results](evals/RESULTS.md).
+The last recorded run, passed **89 of 90** (30 cases, three runs each). Four emergency-phrase cases and the changes they test were added after that run, so the score does not cover them. See the [full results](evals/RESULTS.md).
 
 To run it against your own deployment:
 
